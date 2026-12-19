@@ -1868,6 +1868,11 @@ define(["unistd.h"], [
   "int setdomainname(const char* name, size_t namelen)"
 ])
 
+# GETENTROPY(3)
+define(["unistd.h"], [
+  "int getentropy(void* buf, size_t buflen)"
+])
+
 # GETENV(3)
 define(["stdlib.h"], [
   "char* getenv(const char* name)",
